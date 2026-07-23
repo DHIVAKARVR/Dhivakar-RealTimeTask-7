@@ -1,0 +1,76 @@
+.contacts-page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 56px;
+}
+
+.contacts-page-title {
+  font-size: 80px;
+  font-weight: 700;
+  color: var(--text-primary);
+  letter-spacing: -0.02em;
+}
+
+.contacts-info-col {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 12px;
+  text-align: right;
+}
+
+.contacts-phone-link {
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--text-primary);
+  transition: opacity 0.2s ease;
+}
+
+.contacts-phone-link:hover {
+  opacity: 0.8;
+}
+
+.contacts-address-text {
+  font-size: 15px;
+  color: var(--text-muted);
+}
+
+.contacts-btn-row {
+  margin-top: 16px;
+}
+
+.contacts-map-card {
+  border-radius: 24px;
+  overflow: hidden;
+  height: 480px;
+  border: 1px solid var(--border-color);
+}
+
+.contacts-map-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+@media (max-width: 768px) {
+  .contacts-page-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 24px;
+    margin-bottom: 36px;
+  }
+
+  .contacts-info-col {
+    align-items: flex-start;
+    text-align: left;
+  }
+
+  .contacts-page-title {
+    font-size: 52px;
+  }
+
+  .contacts-map-card {
+    height: 320px;
+  }
+}

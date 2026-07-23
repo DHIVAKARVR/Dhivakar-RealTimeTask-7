@@ -1,0 +1,156 @@
+.about-section {
+  background-color: var(--bg-main);
+  padding-top: 80px;
+  padding-bottom: 0;
+}
+
+.about-top-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 60px;
+}
+
+.about-title-col {
+  flex: 1;
+}
+
+.about-title {
+  font-size: 64px;
+  line-height: 1.05;
+  font-weight: 700;
+  color: var(--text-primary);
+  letter-spacing: -0.02em;
+}
+
+.about-text-col {
+  flex: 0 0 440px;
+  max-width: 440px;
+}
+
+.about-description {
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--text-muted);
+  font-weight: 400;
+}
+
+.about-circles-container {
+  width: 100%;
+}
+
+.about-circles-grid {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 24px;
+  padding: 0;
+  margin-bottom: 0;
+}
+
+.metric-circle {
+  width: 370px;
+  height: 370px;
+  border-radius: 50%;
+  border: 1.5px solid #C5C4BC;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background: transparent;
+  flex-shrink: 0;
+}
+
+.metric-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.metric-number {
+  font-size: 110px;
+  font-weight: 700;
+  line-height: 0.9;
+  color: var(--text-primary);
+  letter-spacing: -0.03em;
+}
+
+.metric-number-wrapper {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+}
+
+.metric-sub-years {
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.metric-label {
+  font-size: 15px;
+  font-weight: 400;
+  color: var(--text-primary);
+  margin-top: 14px;
+}
+
+.about-car-below {
+  display: block;
+  width: 75%;
+  max-width: 960px;
+  margin: -100px auto 0;
+  height: auto;
+}
+
+@media (max-width: 1300px) {
+  .metric-circle {
+    width: 340px;
+    height: 340px;
+  }
+
+  .metric-number {
+    font-size: 90px;
+  }
+
+  .about-title {
+    font-size: 52px;
+  }
+
+  .about-car-below {
+    width: 85%;
+  }
+}
+
+@media (max-width: 900px) {
+  .about-top-row {
+    flex-direction: column;
+    gap: 24px;
+    margin-bottom: 40px;
+  }
+
+  .about-text-col {
+    flex: 1;
+    max-width: 100%;
+  }
+
+  .about-circles-grid {
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+  }
+
+  .metric-circle {
+    width: 300px;
+    height: 300px;
+  }
+
+  .metric-number {
+    font-size: 72px;
+  }
+
+  .about-car-below {
+    width: 100%;
+    margin-top: 0;
+  }
+}
