@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState } from 'react';
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
 import CarGrid from './components/CarGrid';
@@ -13,6 +13,10 @@ import CarDetailPage from './pages/CarDetailPage';
 import ServicesPage from './pages/ServicesPage';
 import ServiceDetailPage from './pages/ServiceDetailPage';
 import ContactsPage from './pages/ContactsPage';
+import LoginPage from './pages/LoginPage';
+import SignupPage from './pages/SignupPage';
+import ForgotPasswordPage from './pages/ForgotPasswordPage';
+import ResetPasswordPage from './pages/ResetPasswordPage';
 
 import ConnectModal from './components/ConnectModal';
 
@@ -59,7 +63,7 @@ function App() {
         onOpenModal={() => setIsModalOpen(true)}
       />
 
-      <main>
+      <main key={currentView} className="page-view-wrapper">
         {currentView === 'home' && (
           <>
             <Hero onFindCarClick={() => handleNavigate('cars')} />
@@ -110,6 +114,22 @@ function App() {
           <ContactsPage 
             onOpenModal={() => setIsModalOpen(true)}
           />
+        )}
+
+        {currentView === 'login' && (
+          <LoginPage onNavigate={handleNavigate} />
+        )}
+
+        {currentView === 'signup' && (
+          <SignupPage onNavigate={handleNavigate} />
+        )}
+
+        {currentView === 'forgot-password' && (
+          <ForgotPasswordPage onNavigate={handleNavigate} />
+        )}
+
+        {currentView === 'reset-password' && (
+          <ResetPasswordPage onNavigate={handleNavigate} />
         )}
       </main>
 

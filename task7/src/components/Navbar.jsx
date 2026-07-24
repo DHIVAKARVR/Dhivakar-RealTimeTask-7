@@ -52,8 +52,17 @@ export default function Navbar({ activeView, onNavigate, onOpenModal }) {
           </button>
         </nav>
 
-        <div className="navbar-phone">
-          <a href="tel:+12403751288">+1 (240) 375-1288</a>
+        <div className="navbar-right-actions">
+          <div className="navbar-phone">
+            <a href="tel:+12403751288">+1 (240) 375-1288</a>
+          </div>
+
+          <button 
+            className={`btn-pill ${activeView === 'login' || activeView === 'signup' ? 'active-auth' : ''}`}
+            onClick={() => handleNavClick('login')}
+          >
+            Sign In
+          </button>
         </div>
 
         <button 
@@ -72,6 +81,9 @@ export default function Navbar({ activeView, onNavigate, onOpenModal }) {
             <button onClick={() => handleNavClick('home', 'about')}>About Us</button>
             <button onClick={() => handleNavClick('services', 'services')}>Services</button>
             <button onClick={() => handleNavClick('contacts')}>Contacts</button>
+            <button className="btn-pill-dark" style={{ marginTop: '8px', justifyContent: 'center' }} onClick={() => handleNavClick('login')}>
+              Sign In <span className="arrow-icon">→</span>
+            </button>
             <a href="tel:+12403751288" className="mobile-phone-link">+1 (240) 375-1288</a>
           </div>
         )}

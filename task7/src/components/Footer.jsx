@@ -20,12 +20,13 @@ export default function Footer({ onNavigate }) {
           <div className="footer-col footer-links-col">
             <button onClick={() => onNavigate && onNavigate('cars')}>Cars</button>
             <button onClick={() => onNavigate && onNavigate('home', 'about')}>About Us</button>
-            <button onClick={() => onNavigate && onNavigate('home', 'about')}>About Us</button>
+            <button onClick={() => onNavigate && onNavigate('services')}>Services</button>
           </div>
 
           <div className="footer-col footer-links-col">
-            <button onClick={() => onNavigate && onNavigate('home', 'cars')}>How to rent</button>
             <button onClick={() => onNavigate && onNavigate('contacts')}>Contacts</button>
+            <button onClick={() => onNavigate && onNavigate('login')}>Sign In</button>
+            <button onClick={() => onNavigate && onNavigate('signup')}>Create Account</button>
           </div>
 
           <div className="footer-col footer-contact-col">

@@ -17,6 +17,8 @@
   aspect-ratio: 960 / 541;
   overflow: hidden;
   background-color: #1A1C1A;
+  transition: box-shadow 0.4s ease;
+  cursor: pointer;
 }
 
 .car-card-img {
@@ -24,11 +26,12 @@
   height: 100%;
   object-fit: cover;
   display: block;
-  transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+  transition: transform 0.7s cubic-bezier(0.16, 1, 0.3, 1), filter 0.5s ease;
 }
 
 .car-card:hover .car-card-img {
-  transform: scale(1.03);
+  transform: scale(1.05);
+  filter: brightness(1.05);
 }
 
 .car-card-overlay {
@@ -39,8 +42,13 @@
   flex-direction: column;
   justify-content: flex-end;
   gap: 8px;
-  background: linear-gradient(180deg, rgba(0, 0, 0, 0.35) 0%, rgba(0, 0, 0, 0.05) 40%, rgba(0, 0, 0, 0.65) 100%);
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0.35) 0%, rgba(0, 0, 0, 0.05) 40%, rgba(0, 0, 0, 0.7) 100%);
   color: #FFFFFF;
+  transition: background 0.4s ease;
+}
+
+.car-card:hover .car-card-overlay {
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0.25) 0%, rgba(0, 0, 0, 0.05) 40%, rgba(0, 0, 0, 0.8) 100%);
 }
 
 .car-price {
@@ -50,6 +58,7 @@
   display: block;
   margin-bottom: 0;
   letter-spacing: 0.01em;
+  transition: opacity 0.3s ease;
 }
 
 .car-title {
@@ -57,6 +66,11 @@
   font-weight: 700;
   color: #FFFFFF;
   letter-spacing: -0.01em;
+  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.car-card:hover .car-title {
+  transform: translateY(-2px);
 }
 
 .car-card-footer {
@@ -76,10 +90,21 @@
   color: #FFFFFF;
   background: rgba(0, 0, 0, 0.25);
   backdrop-filter: blur(4px);
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.car-card:hover .pill-info-miles {
+  background: rgba(255, 255, 255, 0.2);
+  border-color: #FFFFFF;
 }
 
 .car-card-cta {
   background-color: #3A3B35;
+  transition: background-color 0.4s ease;
+}
+
+.car-card-cta:hover {
+  background-color: #2D2E28;
 }
 
 .car-cta-bg-wrapper {
@@ -96,6 +121,12 @@
   height: auto;
   object-fit: contain;
   opacity: 0.3;
+  transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.4s ease;
+}
+
+.car-card-cta:hover .car-cta-img {
+  transform: scale(1.06);
+  opacity: 0.45;
 }
 
 .car-card-overlay-cta {

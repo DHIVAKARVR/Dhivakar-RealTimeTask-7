@@ -60,6 +60,14 @@
   text-align: center;
   background: transparent;
   flex-shrink: 0;
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.metric-circle:hover {
+  border-color: var(--text-primary);
+  background: #FFFFFF;
+  transform: translateY(-6px);
+  box-shadow: 0 16px 32px rgba(37, 38, 35, 0.08);
 }
 
 .metric-content {
